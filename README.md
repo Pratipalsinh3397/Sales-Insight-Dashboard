@@ -244,12 +244,6 @@ This project helped me develop practical skills in:
 
 ---
 
-## Acknowledgements
-
-This project was completed by following the **Codebasics Power BI Sales Insights** project, which provided valuable hands-on experience in Business Intelligence and Power BI development.
-
----
-
 ## Author
 
 **Pratipalsinh Rana**
